@@ -11,6 +11,14 @@ Turn your Strava bulk export into a set of year-in-review posters, all on your o
 
 There's also a rough **fitness age** estimate, worked out from your best 5-minute power.
 
+## 👉 Easiest: use the website
+
+**https://lyndonsa.github.io/my-strava-wrapped/**
+
+Drop your export zip on the page and your posters appear a minute or two later, ready to download. It runs Python in your browser with [Pyodide](https://pyodide.org), so your data never leaves your computer. A laptop or desktop works best.
+
+The rest of this README is for running it from the command line.
+
 Posters are 3600 × 4950 px PNGs, which is big enough to print at about A3. Any poster you don't have enough activities for is skipped.
 
 ---
@@ -28,8 +36,8 @@ Posters are 3600 × 4950 px PNGs, which is big enough to print at about A3. Any 
 You need **Python 3.9 or newer**.
 
 ```bash
-git clone https://github.com/<you>/strava-wrapped.git
-cd strava-wrapped
+git clone https://github.com/lyndonsa/my-strava-wrapped.git
+cd my-strava-wrapped
 python -m pip install -r requirements.txt
 ```
 
@@ -87,6 +95,12 @@ To get coordinates, right-click a spot in Google Maps and the first item in the 
 - **Heat map:** each track is laid onto a 30 m grid (15 m for runs), and each road is coloured by how many *different* activities passed that way.
 - **Climbs:** altitude is despiked, resampled every 20 m and smoothed. A climb is any stretch gaining at least 50 m at 3.5% or more. Flat lead-ins are trimmed off, repeats of the same climb are grouped together, and the most impressive (gain × gradient) are picked. Tracks with obviously broken altitude are ignored.
 - **Fitness age:** your best 5-minute power is turned into a VO2max estimate (Sitko et al. 5-minute equation, nudged up because it reads low and everyday efforts aren't all-out), then compared with the average VO2max by age in Norway's HUNT3 Fitness Study. It's for fun, not a lab test.
+
+## The website (GitHub Pages)
+
+`index.html` and `web/worker.js` form the website. The worker loads Pyodide with NumPy and Matplotlib from jsDelivr, fetches the `strava_wrapped/` Python files from this same site, unpacks only `activities.csv` and `activities/` from the visitor's zip (exports can be several GB because of photos), and runs the same `main()` the command line uses. To host your own copy, go to **Settings → Pages**, choose **Deploy from a branch**, then **main** and **/ (root)**.
+
+Why not log in with Strava instead of uploading a file? Strava's API needs a secret key for login, which can't be kept safe on a static site. Its rate limits (a few hundred requests per 15 minutes) also make fetching a whole year of GPS tracks slow. The export works for everyone and keeps everything private.
 
 ## Limits
 
