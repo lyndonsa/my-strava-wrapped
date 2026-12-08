@@ -1,0 +1,12 @@
+# your personal data - never commit these
+export_*.zip
+export_*/
+wrapped/
+*.png
+!docs/*.png
+
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/

@@ -1,0 +1,220 @@
+{
+  "_comment": "Example labels for riders based in Kendal, Cumbria. Copy this file, change it for your area, and pass it with --labels. Every section is optional.",
+  "area": "Kendal and the South Lakes",
+  "places": [
+    {
+      "name": "Kendal",
+      "lat": 54.328,
+      "lon": -2.746
+    },
+    {
+      "name": "Windermere",
+      "lat": 54.38,
+      "lon": -2.907
+    },
+    {
+      "name": "Bowness",
+      "lat": 54.3625,
+      "lon": -2.919
+    },
+    {
+      "name": "Ambleside",
+      "lat": 54.432,
+      "lon": -2.962,
+      "side": "left"
+    },
+    {
+      "name": "Grasmere",
+      "lat": 54.4594,
+      "lon": -3.0244
+    },
+    {
+      "name": "Staveley",
+      "lat": 54.376,
+      "lon": -2.818
+    },
+    {
+      "name": "Hawkshead",
+      "lat": 54.375,
+      "lon": -2.998
+    },
+    {
+      "name": "Coniston",
+      "lat": 54.369,
+      "lon": -3.075
+    },
+    {
+      "name": "Newby Bridge",
+      "lat": 54.268,
+      "lon": -2.97,
+      "side": "left"
+    },
+    {
+      "name": "Cartmel",
+      "lat": 54.2013,
+      "lon": -2.9527
+    },
+    {
+      "name": "Grange-over-Sands",
+      "lat": 54.192,
+      "lon": -2.91,
+      "side": "left"
+    },
+    {
+      "name": "Arnside",
+      "lat": 54.2015,
+      "lon": -2.8335
+    },
+    {
+      "name": "Milnthorpe",
+      "lat": 54.227,
+      "lon": -2.766
+    },
+    {
+      "name": "Blackpool",
+      "lat": 53.8175,
+      "lon": -3.0357
+    },
+    {
+      "name": "Morecambe",
+      "lat": 54.065,
+      "lon": -2.875
+    }
+  ],
+  "landmarks": [
+    {
+      "name": "Kendal Castle",
+      "lat": 54.3249,
+      "lon": -2.7364
+    },
+    {
+      "name": "Oxenholme station",
+      "lat": 54.305,
+      "lon": -2.722
+    }
+  ],
+  "peaks": [
+    {
+      "name": "Red Screes",
+      "height": 776,
+      "lat": 54.47006,
+      "lon": -2.93347
+    },
+    {
+      "name": "Wansfell Pike",
+      "height": 482,
+      "lat": 54.4316,
+      "lon": -2.9354,
+      "side": "below"
+    },
+    {
+      "name": "Gummer's How",
+      "height": 321,
+      "lat": 54.28847,
+      "lon": -2.93857
+    },
+    {
+      "name": "Benson Knott",
+      "height": 319,
+      "lat": 54.3395,
+      "lon": -2.6955
+    },
+    {
+      "name": "Whitbarrow",
+      "height": 215,
+      "lat": 54.27557,
+      "lon": -2.85996
+    },
+    {
+      "name": "Arnside Knott",
+      "height": 159,
+      "lat": 54.1902,
+      "lon": -2.8351,
+      "side": "right"
+    }
+  ],
+  "water": [
+    {
+      "name": "Windermere",
+      "lat": 54.33,
+      "lon": -2.9525,
+      "rotation": 86
+    }
+  ],
+  "climbs": [
+    {
+      "name": "The Struggle",
+      "subtitle": "Ambleside to Kirkstone Pass",
+      "lat": 54.4656,
+      "lon": -2.925,
+      "start": [
+        54.431,
+        -2.964
+      ]
+    },
+    {
+      "name": "Kirkstone Pass",
+      "subtitle": "via Troutbeck",
+      "lat": 54.4643,
+      "lon": -2.9254,
+      "start": [
+        54.417,
+        -2.906
+      ]
+    },
+    {
+      "name": "Red Bank",
+      "subtitle": "from Grasmere",
+      "lat": 54.4383,
+      "lon": -3.022
+    },
+    {
+      "name": "Gummer's How",
+      "subtitle": "Fell Foot Brow from Newby Bridge",
+      "lat": 54.2823,
+      "lon": -2.9363
+    },
+    {
+      "name": "Underbarrow Road",
+      "subtitle": "up to Scout Scar",
+      "lat": 54.3243,
+      "lon": -2.788
+    },
+    {
+      "name": "Brigsteer Brow",
+      "subtitle": "from Brigsteer",
+      "lat": 54.2982,
+      "lon": -2.7849
+    },
+    {
+      "name": "Levens",
+      "subtitle": "through the village",
+      "lat": 54.2749,
+      "lon": -2.7719
+    }
+  ],
+  "resorts": [
+    {
+      "name": "Les Deux Alpes",
+      "subtitle": "French Alps",
+      "lat": 45.0,
+      "lon": 6.17
+    },
+    {
+      "name": "Serre Chevalier",
+      "lat": 44.92,
+      "lon": 6.58
+    },
+    {
+      "name": "Portes du Soleil",
+      "subtitle": "around Les Gets, Morzine and Avoriaz",
+      "lat": 46.17,
+      "lon": 6.73
+    },
+    {
+      "name": "Pal–Arinsal, Andorra",
+      "lat": 42.56,
+      "lon": 1.46
+    }
+  ]
+}
